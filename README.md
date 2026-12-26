@@ -6,13 +6,16 @@ Muhammad Hashir (Student ID: CA/DF1/457192)
 ## What this is
 Charts from one day of official mandi (wholesale market) prices from
 AMIS Pakistan (amis.pk), collected on **11 December 2026** through my own
-Mandi Price Intelligence project. Most prices are Rs per 100 kg; only those
-rows are charted so every bar is comparable.
+Mandi Price Intelligence project. Most prices are Rs per 100 kg; price bars
+use only those rows so every bar is comparable (the one-day
+percentage-change chart uses all rows, since a percentage is comparable
+across units).
 
 ## Files
 - `data_visualization.ipynb` — the charts notebook
 - `mandi_prices_2026-12-11.csv` — the data snapshot used, with source and
   collection date inside
+- `requirements.txt` — pandas, matplotlib and seaborn
 - Running the notebook also saves `linkedin_onion_chart.png`, the clean
   square chart made for my LinkedIn post
 
@@ -26,7 +29,7 @@ rows are charted so every bar is comparable.
 
 ## Run it
 Open `data_visualization.ipynb` in Jupyter or Google Colab and run all
-cells. It needs pandas, matplotlib and seaborn. The CSV must sit next to
-the notebook.
+cells. Install the dependencies first
+(`pip install -r requirements.txt`). The CSV must sit next to the notebook.
 
 Data source: AMIS Pakistan (amis.pk), collected 11 December 2026.
